@@ -1,0 +1,125 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0" version="29.3.2">
+  <diagram name="Page-1" id="QpI7eDgT0dnJtTmyG8ot">
+    <mxGraphModel dx="1505" dy="818" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-25" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" value="Customer" vertex="1">
+          <mxGeometry height="39" width="93" x="788" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-26" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" value="Veterinarian" vertex="1">
+          <mxGeometry height="39" width="113" x="71" y="381" as="geometry" />
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-27" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" value="Cashier" vertex="1">
+          <mxGeometry height="39" width="77" x="425" y="381" as="geometry" />
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-28" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" value="Pharmacy Staff" vertex="1">
+          <mxGeometry height="39" width="133" x="689" y="381" as="geometry" />
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-29" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" value="Admin" vertex="1">
+          <mxGeometry height="39" width="70" x="1043" y="381" as="geometry" />
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-30" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" value="Stripe" vertex="1">
+          <mxGeometry height="39" width="67" x="1392" y="381" as="geometry" />
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-31" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" value="Email Service" vertex="1">
+          <mxGeometry height="39" width="121" x="1579" y="381" as="geometry" />
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-32" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="0.0&#xa;    Pet Shop &amp; Vet Clinic&#xa;    System" vertex="1">
+          <mxGeometry height="102" width="211" x="729" y="181" as="geometry" />
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-33" edge="1" parent="1" source="q4ltG1o26zB0LVIeO4PO-25" style="curved=1;startArrow=none;endArrow=block;exitX=0.21;exitY=1;entryX=0.26;entryY=0;rounded=0;" target="q4ltG1o26zB0LVIeO4PO-32" value="Registration Data, Orders, Appointments, Pet Info">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="724" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-34" edge="1" parent="1" source="q4ltG1o26zB0LVIeO4PO-32" style="curved=1;startArrow=none;endArrow=block;exitX=0.74;exitY=0;entryX=0.78;entryY=1;rounded=0;" target="q4ltG1o26zB0LVIeO4PO-25" value="Order Confirmation, Appointment Details, Invoices">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="944" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-35" edge="1" parent="1" source="q4ltG1o26zB0LVIeO4PO-26" style="curved=1;startArrow=none;endArrow=block;exitX=0.77;exitY=0;entryX=0;entryY=0.67;rounded=0;" target="q4ltG1o26zB0LVIeO4PO-32" value="Consultation Notes, Prescriptions, Vaccinations">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="235" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-36" edge="1" parent="1" source="q4ltG1o26zB0LVIeO4PO-32" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.63;entryX=0.23;entryY=0;rounded=0;" target="q4ltG1o26zB0LVIeO4PO-26" value="Patient Queue, Pet History">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-37" edge="1" parent="1" source="q4ltG1o26zB0LVIeO4PO-27" style="curved=1;startArrow=none;endArrow=block;exitX=0.73;exitY=0;entryX=0;entryY=0.84;rounded=0;" target="q4ltG1o26zB0LVIeO4PO-32" value="Payment Records">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="526" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-38" edge="1" parent="1" source="q4ltG1o26zB0LVIeO4PO-32" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.74;entryX=0.26;entryY=0;rounded=0;" target="q4ltG1o26zB0LVIeO4PO-27" value="Pending Bills">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-39" edge="1" parent="1" source="q4ltG1o26zB0LVIeO4PO-28" style="curved=1;startArrow=none;endArrow=block;exitX=0.67;exitY=0;entryX=0.5;entryY=1;rounded=0;" target="q4ltG1o26zB0LVIeO4PO-32" value="Dispensing Records">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="834" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-40" edge="1" parent="1" source="q4ltG1o26zB0LVIeO4PO-32" style="curved=1;startArrow=none;endArrow=block;exitX=0.12;exitY=1;entryX=0.33;entryY=0;rounded=0;" target="q4ltG1o26zB0LVIeO4PO-28" value="Prescription Details">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="677" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-41" edge="1" parent="1" source="q4ltG1o26zB0LVIeO4PO-29" style="curved=1;startArrow=none;endArrow=block;exitX=0.88;exitY=0;entryX=1;entryY=0.81;rounded=0;" target="q4ltG1o26zB0LVIeO4PO-32" value="System Config, User Management">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1170" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-42" edge="1" parent="1" source="q4ltG1o26zB0LVIeO4PO-32" style="curved=1;startArrow=none;endArrow=block;exitX=0.87;exitY=1;entryX=0.13;entryY=0;rounded=0;" target="q4ltG1o26zB0LVIeO4PO-29" value="Reports, Analytics">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="986" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-43" edge="1" parent="1" source="q4ltG1o26zB0LVIeO4PO-32" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.7;entryX=0.19;entryY=0;rounded=0;" target="q4ltG1o26zB0LVIeO4PO-30" value="Payment Request">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1352" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-44" edge="1" parent="1" source="q4ltG1o26zB0LVIeO4PO-30" style="curved=1;startArrow=none;endArrow=block;exitX=0.81;exitY=0;entryX=1;entryY=0.66;rounded=0;" target="q4ltG1o26zB0LVIeO4PO-32" value="Payment Response">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1499" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q4ltG1o26zB0LVIeO4PO-45" edge="1" parent="1" source="q4ltG1o26zB0LVIeO4PO-32" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.63;entryX=0.5;entryY=0;rounded=0;" target="q4ltG1o26zB0LVIeO4PO-31" value="Email Request">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1639" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
